@@ -1,0 +1,13 @@
+[project]
+name = "h3-director-max"
+description = "Max's fork of Muse Minimax Director V1.2 - timeline director for MiniMax H3 with code-level turbo LoRA presets (per-checkpoint auto routing), syncable Seed Hunt scratch dir for cross-machine scout->master handoff, deeper per-chunk VRAM flushing, and bundled scout/master drama workflows. Upstream: muse-collective-26/MiniMaxH3-Director-V1.2 (MIT)."
+version = "1.0.0"
+license = { file = "LICENSE" }
+
+[project.urls]
+Repository = "https://github.com/m4r0z/h3-director-max"
+
+[tool.comfy]
+PublisherId = ""
+DisplayName = "H3 Director (Max Fork)"
+Icon = ""
